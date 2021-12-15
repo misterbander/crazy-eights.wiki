@@ -1,5 +1,3 @@
-# Crazy Eights Multiplayer Guide
-
 Crazy Eights supports multiplayer and allows players to host and join rooms and play together online. This section explains how to create and join a room.
 
 You have two options. You could **play together under the same Local Area Network (LAN)**, or **play together over the Internet**.
