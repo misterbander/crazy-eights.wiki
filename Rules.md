@@ -1,5 +1,3 @@
-# Crazy Eights Rules
-
 Crazy Eights is a 2-6 player shedding card game where the objective of the game is to **be the first player to discard all of your cards.**
 
 Each player is dealt 5 cards (7 for two players), and play proceeds clockwise.
